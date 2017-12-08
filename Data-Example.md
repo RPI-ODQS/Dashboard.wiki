@@ -1,6 +1,6 @@
-#Data Example(Json)  
+# Data Example(Json)  
   
-/data(post)  
+## /data(post)  
 {  
     "Building ID":"000001",  
     "Data":{  
