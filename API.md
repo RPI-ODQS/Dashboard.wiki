@@ -179,3 +179,23 @@ req: {
   buildingList: []
 }
 ```
+
+### /picture (GET)
+req: {
+  buildingId: number,
+  timeTo: 0000-00-00 00:00:00,
+  timeFrom: 0000-00-00 00:00:00
+}
+res: {
+  url: []
+}
+```
+### /command (POST)
+req: {
+  buildingId: number,
+  type: number,
+  parameterVar1: Float,
+  parameterVar2: Float,
+  time: 0000-00-00 00:00:00
+}
+```
