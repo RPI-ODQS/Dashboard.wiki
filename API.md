@@ -181,6 +181,7 @@ req: {
 ```
 
 ### /picture (GET)
+```javascript
 req: {
   buildingId: number,
   timeTo: 0000-00-00 00:00:00,
