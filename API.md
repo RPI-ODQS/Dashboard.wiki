@@ -192,6 +192,7 @@ res: {
 }
 ```
 ### /command (POST)
+```javascript
 req: {
   buildingId: number,
   type: number,
