@@ -207,7 +207,7 @@ req: {
   buildingId: number,
 }
 res: {
-  com: [  
+  command: [  
     {
       buildingId: number, // 这个不知道要不要
       commandId: number,
