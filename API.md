@@ -201,3 +201,23 @@ req: {
   time: 0000-00-00 00:00:00
 }
 ```
+### /command (GET)
+```javascript
+req: {
+  buildingId: number,
+}
+res: {
+  com: [  
+    {
+      buildingId: number, // 这个不知道要不要
+      commandId: number,
+      type: number,
+      parameterVar1: Float,
+      parameterVar2: Float,
+      time: string ("0000-00-00 00:00:00")
+      action_time: string ("0000-00-00 00:00:00"): or null
+      status: number
+    }
+  ]
+}
+```
