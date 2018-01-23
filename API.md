@@ -215,7 +215,7 @@ res: {
       parameterVar1: Float,
       parameterVar2: Float,
       time: string ("0000-00-00 00:00:00")
-      action_time: string ("0000-00-00 00:00:00"): or null
+      actionTime: string ("0000-00-00 00:00:00"): or null
       status: number
     }
   ]
