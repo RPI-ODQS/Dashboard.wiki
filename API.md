@@ -71,9 +71,10 @@ res: {
 ```javascript
 req: {
   buildingId: number
-  name：{
-    id : number
-    name : string
+  headers：{
+    {id : number， name : string}，
+    ……
+  }
 }
 res: {
   status : string
