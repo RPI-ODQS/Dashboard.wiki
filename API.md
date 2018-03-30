@@ -67,6 +67,20 @@ res: {
 }
 ```
 
+### /sos/header (post)
+```javascript
+req: {
+  buildingId: number
+  name：{
+    id : number
+    name : string
+}
+res: {
+  status : string
+}
+```
+
+
 ### /sos/data (get)
 ```javascript
 req: {
